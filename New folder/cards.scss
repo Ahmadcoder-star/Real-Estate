@@ -1,0 +1,253 @@
+// Define variables for primary colors
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.pillar-footer {
+    $dark-bg: #03060E;
+    $light-text: #FFFFF7;
+    $accent-color: #FF4136;
+    $divider-color: #333333;
+
+    background-color: $dark-bg;
+    color: $light-text;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    position: relative;
+
+    .custom-padding {
+        padding: 0 4rem;
+    }
+
+    .footer-title {
+        color: $light-text;
+        font-weight: bold;
+    }
+
+    .footer-text {
+        color: $light-text;
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .footer-contact,
+    .footer-links {
+        li {
+            margin-bottom: 10px;
+            color: $light-text;
+            font-size: 0.9rem;
+            cursor: pointer;
+
+            &:hover {
+                color: $accent-color;
+            }
+        }
+
+        .footer-link {
+            font-size: 1rem;
+        }
+
+        .icon {
+            color: $accent-color;
+            margin-right: 0.3rem;
+        }
+
+        .text {
+            font-size: 1.1rem;
+        }
+    }
+
+    .footer-icon {
+        color: $light-text;
+        border: 1px solid #1E1F22;
+        height: 35px !important;
+        width: 35px !important;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $accent-color;
+        }
+    }
+
+    .footer-link {
+        color: $light-text;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.3s ease;
+        display: block;
+
+        &:hover {
+            color: $accent-color;
+        }
+    }
+
+    .footer-logo {
+        max-width: 200px;
+        height: auto;
+    }
+
+    .map-container {
+        position: relative;
+        border-radius: 8px;
+        overflow: hidden;
+
+        img {
+            border-radius: 8px;
+        }
+    }
+
+    .view-map-link {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background-color: $light-text !important;
+        color: #619EEF;
+        padding: 5px 10px;
+        box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.4);
+        font-size: 0.8rem;
+        font-weight: 400;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .instagram-link {
+        color: $accent-color;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .nice-gallery-text {
+        color: #ffffff;
+        font-weight: 500;
+        font-size: 1.6rem;
+    }
+
+    .gallery-thumbs {
+        width: 100%;
+
+        img {
+            max-width: 90px;
+            max-height: 90px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 1px solid #333;
+        }
+    }
+
+    // Responsive adjustments
+    @media (max-width: 767.98px) {
+        .row>div {
+            text-align: center;
+        }
+
+        .footer-links,
+        .footer-contact {
+            padding-left: 0;
+        }
+
+        .footer-links li,
+        .footer-contact li {
+            display: inline-block;
+            margin: 0 10px 10px 10px;
+        }
+
+        .footer-links li a,
+        .footer-contact li {
+            display: inline;
+        }
+
+        .gallery-thumbs {
+            justify-content: center !important;
+        }
+
+        .footer-logo {
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+
+        .back-to-top-fab {
+            top: auto;
+            bottom: 20px;
+            right: 20px;
+        }
+    }
+}
+
+.copyright-bar {
+    $dark-bg: #03060E;
+    $light-text: #FFFFF7;
+    $accent-color: #FF4136;
+    $social-icon-size: 30px;
+
+    background-color: $dark-bg;
+    color: $light-text;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative; // To position the back-to-top button
+    padding: 1.5rem 4rem;
+
+    .copyright-text {
+        font-size: 0.9rem;
+    }
+
+    .pillar-brand {
+        color: $accent-color;
+    }
+
+    .social-label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: $light-text;
+    }
+
+    .social-icon {
+        color: $light-text;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: $social-icon-size;
+        height: $social-icon-size;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        text-decoration: none;
+        margin-left: 0.5rem;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+
+        &:hover {
+            color: $light-text;
+            background-color: $accent-color;
+            border-color: $accent-color;
+        }
+    }
+
+    // Responsive adjustments
+    @media (max-width: 767.98px) {
+        .copyright-text {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .social-media-links {
+            text-align: center !important;
+        }
+
+        .back-to-top-fab {
+            right: 50%;
+            transform: translate(50%, -50%);
+            // You might remove it entirely on mobile or move it to a corner if necessary
+        }
+    }
+}

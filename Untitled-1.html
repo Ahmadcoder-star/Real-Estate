@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selectable Dropdown</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 50px;
+    }
+
+    /* Dropdown container */
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Dropdown button */
+    .dropdown-btn {
+      background: #111827;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dropdown-btn img {
+      width: 20px;
+      height: 14px;
+    }
+
+    .dropdown-btn::after {
+      content: "▼";
+      font-size: 0.7rem;
+      margin-left: 5px;
+    }
+
+    /* Dropdown content */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 140px;
+      background: white;
+      border-radius: 4px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      overflow: hidden;
+      z-index: 1000;
+    }
+
+    .dropdown-content a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+      background: #f2f2f2;
+    }
+
+    .dropdown-content a.active {
+      background: #f44336;
+      color: white;
+    }
+
+    /* Show menu when open */
+    .dropdown.open .dropdown-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="dropdown" id="langDropdown">
+    <!-- button -->
+    <div class="dropdown-btn">
+      <img src="https://flagcdn.com/w20/in.png" alt="Hindi"> 
+      <span>Hindi</span>
+    </div>
+
+    <!-- dropdown menu -->
+    <div class="dropdown-content">
+      <a href="#" data-lang="English" data-flag="https://flagcdn.com/w20/gb.png"> 
+        <img src="https://flagcdn.com/w20/gb.png" alt=""> English
+      </a>
+      <a href="#" data-lang="Spanish" data-flag="https://flagcdn.com/w20/es.png"> 
+        <img src="https://flagcdn.com/w20/es.png" alt=""> Spanish
+      </a>
+      <a href="#" data-lang="Hindi" data-flag="https://flagcdn.com/w20/in.png" class="active"> 
+        <img src="https://flagcdn.com/w20/in.png" alt=""> Hindi
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const dropdown = document.getElementById('langDropdown');
+    const btn = dropdown.querySelector('.dropdown-btn');
+    const btnText = btn.querySelector('span');
+    const btnFlag = btn.querySelector('img');
+    const options = dropdown.querySelectorAll('.dropdown-content a');
+
+    // Toggle dropdown open/close
+    btn.addEventListener('click', () => {
+      dropdown.classList.toggle('open');
+    });
+
+    // Select option
+    options.forEach(option => {
+      option.addEventListener('click', (e) => {
+        e.preventDefault();
+
+        // Remove active class from all
+        options.forEach(o => o.classList.remove('active'));
+        option.classList.add('active');
+
+        // Update button text & flag
+        btnText.textContent = option.dataset.lang;
+        btnFlag.src = option.dataset.flag;
+
+        // Close menu
+        dropdown.classList.remove('open');
+      });
+    });
+
+    // Close dropdown if clicked outside
+    document.addEventListener('click', (e) => {
+      if (!dropdown.contains(e.target)) {
+        dropdown.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

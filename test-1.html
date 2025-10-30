@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Carousel</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Owl Carousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        .testimonial-card {
+            border-radius: 18px;
+            border: none;
+            padding: 40px;
+            background: #fff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .testimonial-card:hover .quote-icon {
+
+            filter: invert(50%) sepia(94%) saturate(7471%) hue-rotate(353deg) brightness(95%) contrast(200%);
+
+        }
+
+        .testimonial-header {
+            margin-bottom: 2rem;
+        }
+
+        .testimonial-card .quote-icon {
+            height: 70px;
+            width: auto;
+            opacity: 0.3;
+            color: #ccc;
+            max-width: 100px;
+        }
+
+        .brand-logo-wrapper {
+            max-width: 120px;
+            height: auto;
+        }
+
+        .testimonial-text {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 0;
+        }
+
+        .testimonial-card blockquote {
+            border-left: none;
+            margin-bottom: 2.5rem;
+        }
+
+        .author-name {
+            /* font-size: 1.2rem; */
+            font-weight: 600;
+            color: #222;
+        }
+
+        .author-title {
+            font-size: 1.12rem;
+            color: #666;
+        }
+
+        .profile-img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border: 2px solid #f0f0f0;
+        }
+
+        .rating-badge {
+            background-color: #222 !important;
+            color: #fff;
+            font-size: 0.9rem;
+            padding: 0.4em 0.8em;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            left: 45px;
+            top: 35px;
+        }
+
+        .rating-badge i {
+            font-size: 0.7em;
+            color: #FFB539;
+        }
+
+
+        .owl-carousel .item {
+            padding: 10px;
+        }
+
+        .brand-logo-wrapper img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid py-5">
+        <div class="owl-carousel testimonial-carousel">
+
+            <div class="item">
+                <div class="testimonial-card">
+                    <div class="testimonial-header d-flex justify-content-between align-items-start mb-4">
+                        <img src="images/quote.svg" alt="Quote Icon" class="quote-icon img-fluid">
+                        <div class="brand-logo-wrapper"> <img src="images/brand-logo-1.png" alt="Real Estate Logo"
+                                class="img-fluid">
+                        </div>
+                    </div>
+
+                    <blockquote class="mb-5">
+                        <p class="testimonial-text"> “Great experience for a work traveler! Everything from hours is our
+                            part the central location to the quiet desk, supportive staff, ok but it and reliable Wi-Fi
+                            on was just right for working hours.” </p>
+                    </blockquote>
+
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <h6 class="mb-0 author-name fs-3">Julia Era</h6> <small class="text-muted author-title">Property
+                                owner</small>
+                        </div>
+                        <div class="d-flex align-items-center position-relative"> <img src="images/testi_1.jpeg"
+                                alt="Author Image" class="img-fluid rounded-circle profile-img">
+                            <span class="rating-badge position-absolute badge rounded-pill bg-dark text-center">
+                                <i class="fa fa-star"></i><br>4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="testimonial-card">
+                    <div class="testimonial-header d-flex justify-content-between align-items-start mb-4">
+                        <img src="images/quote.svg" alt="Quote Icon" class="quote-icon img-fluid">
+                        <div class="brand-logo-wrapper"> <img src="images/brand-logo-2.png" alt="Real Estate Logo"
+                                class="img-fluid">
+                        </div>
+                    </div>
+
+                    <blockquote class="mb-5">
+                        <p class="testimonial-text"> "Perfect place for a business trip! The location was convenient,
+                            and the Wi-Fi was reliable. I had everything I needed, from a quiet workspace in the room to
+                            a great breakfast in the morning."
+                        </p>
+                    </blockquote>
+
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <h6 class="mb-0 author-name fs-3">Marshell Jack</h6> <small class="text-muted author-title">Property
+                                owner</small>
+                        </div>
+                        <div class="d-flex align-items-center position-relative"> <img src="images/testi_2.jpeg"
+                                alt="Author Image" class="img-fluid rounded-circle profile-img">
+                            <span class="rating-badge position-absolute badge rounded-pill bg-dark text-center">
+                                <i class="fa fa-star"></i><br>4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="testimonial-card">
+                    <div class="testimonial-header d-flex justify-content-between align-items-start mb-4">
+                        <img src="images/quote.svg" alt="Quote Icon" class="quote-icon img-fluid">
+                        <div class="brand-logo-wrapper"> <img src="images/brand-logo-3.png" alt="Real Estate Logo"
+                                class="img-fluid">
+                        </div>
+                    </div>
+
+                    <blockquote class="mb-5">
+                        <p class="testimonial-text"> "Ideal business accommodation! I loved the fast Wi-Fi, peaceful
+                            room with a desk and other, strong coffee in the on morning, my trip super and the breakfast
+                            kept me throughout the trip."
+                        </p>
+                    </blockquote>
+
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <h6 class="mb-0 author-name fs-3">Carlos Bauch</h6> <small class="text-muted author-title">Property
+                                owner</small>
+                        </div>
+                        <div class="d-flex align-items-center position-relative">
+                            <img src="images/testi_3.jpeg" alt="Author Image"
+                                class="img-fluid rounded-circle profile-img">
+                            <span class="rating-badge position-absolute badge rounded-pill bg-dark text-center">
+                                <i class="fa fa-star"></i><br>4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        $(".testimonial-carousel").owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: false,
+            dots: true,
+            autoplay: true,
+            autoplayTimeout: 4000,
+            smartSpeed: 800,
+            //   stagePadding: 420,
+            responsive: {
+                0: { items: 1, stagePadding: 130, },
+                768: { items: 1, stagePadding: 210, },
+                1200: { items: 1, stagePadding: 420, }
+            }
+        });
+    </script>
+</body>
+
+</html>
